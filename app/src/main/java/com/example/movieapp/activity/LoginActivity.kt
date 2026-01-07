@@ -1,13 +1,12 @@
-package com.example.movieapp
+package com.example.movieapp.activity
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.EditText
 import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.AppCompatButton
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import com.example.movieapp.R
 
 
 class LoginActivity : AppCompatActivity() {
@@ -44,10 +43,11 @@ class LoginActivity : AppCompatActivity() {
             return
         }
 
-        // Login demo (sau này thay bằng API / DB)
+        // Login demo
         if (username == "admin" && password == "123456") {
-            Toast.makeText(this, "Login successful 🎉", Toast.LENGTH_SHORT).show()
-            // TODO: chuyển sang màn Home
+            val intent = Intent(this, MainActivity::class.java)
+            startActivity(intent)
+            finish()
         } else {
             Toast.makeText(this, "Invalid username or password", Toast.LENGTH_SHORT).show()
         }

@@ -1,9 +1,10 @@
-package com.example.movieapp
+package com.example.movieapp.activity
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.AppCompatButton
+import com.example.movieapp.R
 
 class IntroActivity : AppCompatActivity() {
 
